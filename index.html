@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>PLAY GROUP – بلاي جروب | العب، نظّم، واجمع أصحابك</title>
+<meta name="claude:search" content="موقع عربي تفاعلي لتطبيق PLAY GROUP (بلاي جروب) لتنظيم مجموعات كرة القدم وحجوزات الملاعب ومواعيد تصوير اليوتيوبرز. يشمل إنشاء حساب، المجموعات، حجز الملاعب بحالات الحجز، مواعيد التصوير، جدول المواعيد، الإشعارات، رصيد تجريبي، ولوحة إدارة. بألوان الأخضر والأسود والأبيض وصورة ملعب ليلي.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef0ee;--surface:#fff;--ink:#101512;--muted:#5a655d;--line:#d9dfda;--green:#14833b;--yel:#ffd02e;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c110e;--surface:#151d18;--ink:#eef3ef;--muted:#9aa89f;--line:#26332b;--green:#22a050}}
+:root[data-theme="dark"]{--bg:#0c110e;--surface:#151d18;--ink:#eef3ef;--muted:#9aa89f;--line:#26332b;--green:#22a050}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.7 Tajawal,"Segoe UI",Tahoma,Arial,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#0a0f0c;z-index:10}
+h1,h2{font-family:Lalezar,Tajawal,Tahoma,sans-serif;font-weight:400;margin:0}
+h2{font-size:1.9rem;margin:18px 0 8px}h3{margin:20px 0 6px}
+a{color:var(--green)}
+:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:#0a0f0c;color:#fff}
+.top{max-width:900px;margin:auto;padding:0 16px;height:58px;display:flex;align-items:center;justify-content:space-between}
+.logo{font:400 1.5rem/1 Lalezar,"Arial Black",sans-serif;color:#fff;text-decoration:none;letter-spacing:.03em}
+#me a{color:#fff;font-weight:700;text-decoration:none;border:1px solid #3a4a40;padding:6px 14px;border-radius:10px}
+main{max-width:900px;margin:auto;padding:16px 16px 40px}
+.back{display:inline-block;margin-top:4px;font-weight:700}
+.hero{position:relative;overflow:hidden;border-radius:18px;background:#050807;min-height:270px}
+.hero svg{position:absolute;inset:0;width:100%;height:100%}
+.ht{position:relative;text-align:center;color:#fff;padding:56px 16px}
+.ht h1{font-size:clamp(2.8rem,12vw,5.2rem);letter-spacing:.05em;line-height:1.1;text-shadow:0 4px 24px #000}
+.ht p{margin:4px 0 16px;font-size:1.3rem;font-weight:700;text-shadow:0 2px 12px #000}
+.btn,summary.btn{display:inline-block;background:var(--green);color:#fff;border:0;border-radius:12px;padding:12px 22px;font:700 1rem Tajawal,sans-serif;text-decoration:none;cursor:pointer;list-style:none}
+.btn.y{background:var(--yel);color:#2a2200}
+.lead{font-size:1.15rem}
+.wel{display:grid;gap:8px;margin-top:8px}
+.bal{background:#0a0f0c;color:#fff;border-radius:14px;padding:14px 18px;display:grid;gap:2px}
+.bal b{font:400 2.4rem/1.2 Lalezar,sans-serif;color:var(--yel)}.bal small{color:#b9c6bd}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin:16px 0}
+.tiles a{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 10px;text-align:center;text-decoration:none;color:var(--ink);font-weight:700;display:grid;gap:4px;min-height:96px;align-content:center}
+.tiles span{font-size:1.9rem}
+.frm{display:grid;gap:12px;margin:12px 0}
+label{display:grid;gap:4px;font-weight:700}
+input,select,textarea{font:inherit;padding:11px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);width:100%}
+details.new{margin:10px 0}
+details.new .frm{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:10px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:12px 0}
+.card h3{margin:0 0 4px;font-size:1.2rem}.card p{margin:0 0 8px;color:var(--muted)}.card b{color:var(--ink)}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.acts button,.ev button,details button,.mn button{font:inherit;font-weight:700;padding:8px 14px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;width:auto}
+.acts select{width:auto;padding:8px}
+.st{font:700 .75rem Tajawal,sans-serif;padding:2px 9px;border-radius:8px;vertical-align:middle}
+.s0{background:var(--ink);color:var(--bg)}.s1{background:var(--yel);color:#2a2200}.s2{background:var(--green);color:#fff}.s3{background:#b3261e;color:#fff}
+.err{color:#b3261e;margin:0;font-weight:700}.muted{color:var(--muted)}
+.mn{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:8px 0}
+.day{margin:18px 0 4px;color:var(--green)}
+.ev{display:flex;flex-wrap:wrap;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:6px 0}
+.ev time{font-weight:700;min-width:64px}.ev b{margin-inline-start:auto}
+.nt{background:var(--surface);border-inline-start:4px solid var(--green);padding:8px 12px;margin:6px 0;border-radius:8px}
+.nt small{display:block;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px}
+.stats div{background:#0a0f0c;color:#fff;border-radius:12px;padding:12px;text-align:center}
+.stats b{display:block;font:400 2rem/1.2 Lalezar,sans-serif;color:var(--yel)}
+.pf{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px}
+.pf dt{color:var(--muted)}.pf dd{margin:0;font-weight:700}
+details{margin:10px 0}summary{cursor:pointer;font-weight:700}
+</style>
+</head>
+<body>
+<header><div class="top"><a class="logo" href="#home">PLAY GROUP</a><span id="me"></span></div></header>
+<main id="app"><noscript>يحتاج الموقع إلى تفعيل JavaScript.</noscript></main>
+<script>
+const $=s=>document.querySelector(s),uid=()=>Math.random().toString(36).slice(2,9);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let D;try{D=JSON.parse(localStorage.getItem('pg2'))}catch(e){}
+D=D||{users:[],cur:null,groups:[],bookings:[],shoots:[],notes:[]};
+const save=()=>{try{localStorage.setItem('pg2',JSON.stringify(D))}catch(e){}};
+const me=()=>D.users.find(u=>u.id===D.cur),mine=x=>x.owner===D.cur||(x.mem||[]).includes(D.cur);
+const note=(t,u)=>D.notes.push({u:u||D.cur,t,d:Date.now()});
+const ST=['طلب جديد','قيد الانتظار','مؤكد','ملغي'];
+const F={
+group:{k:'groups',t:'إنشاء مجموعة جديدة',f:[['name','اسم المجموعة'],['type','نوع المجموعة',['كرة قدم','نشاط جماعي','أخرى']],['desc','وصف المجموعة','textarea'],['members','عدد الأعضاء','number'],['date','تاريخ النشاط','date'],['time','موعد بداية النشاط','time'],['place','مكان النشاط'],['resp','المسؤول عن المكان'],['org','منظم المجموعة'],['note','ملاحظات إضافية','textarea']]},
+book:{k:'bookings',t:'حجز ملعب',f:[['stadium','اسم الملعب'],['addr','عنوان الملعب'],['date','تاريخ اللعب','date'],['from','ساعة البداية','time'],['to','ساعة النهاية','time'],['players','عدد اللاعبين','number'],['resp','الشخص المسؤول'],['phone','رقم التواصل مع الملعب (اختياري)','tel'],['note','ملاحظات إضافية','textarea']]},
+shoot:{k:'shoots',t:'مواعيد التصوير',f:[['title','اسم الفيديو'],['channel','القناة أو صانع المحتوى'],['date','تاريخ التصوير','date'],['time','ساعة التصوير','time'],['place','مكان التصوير'],['resp','المسؤول عن المكان'],['people','المشاركون في التصوير'],['count','عدد المشاركين','number'],['desc','وصف المشروع','textarea'],['note','ملاحظات','textarea']]}};
+const SVG=`<svg viewBox="0 0 800 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><radialGradient id="g"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".25" stop-color="#d9ffe6" stop-opacity=".45"/><stop offset="1" stop-color="#d9ffe6" stop-opacity="0"/></radialGradient><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050807"/><stop offset="1" stop-color="#0b2a18"/></linearGradient><clipPath id="p"><polygon points="0,360 800,360 640,175 160,175"/></clipPath></defs><rect width="800" height="360" fill="url(#s)"/><path d="M0 175 L110 125 L690 125 L800 175 V215 H0Z" fill="#0a120d"/><g clip-path="url(#p)"><rect y="175" width="800" height="185" fill="#1a7a37"/><g fill="#23984a"><rect y="200" width="800" height="18"/><rect y="240" width="800" height="26"/><rect y="295" width="800" height="36"/></g></g><g fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="3"><polygon points="60,350 740,350 625,185 175,185"/><line x1="400" y1="185" x2="400" y2="350"/><ellipse cx="400" cy="268" rx="75" ry="28"/></g><g stroke="#33463a" stroke-width="4"><line x1="70" y1="50" x2="70" y2="175"/><line x1="230" y1="50" x2="230" y2="175"/><line x1="570" y1="50" x2="570" y2="175"/><line x1="730" y1="50" x2="730" y2="175"/></g><g fill="url(#g)"><circle cx="70" cy="50" r="75"/><circle cx="230" cy="50" r="75"/><circle cx="570" cy="50" r="75"/><circle cx="730" cy="50" r="75"/></g></svg>`;
+const fld=([n,l,t])=>`<label>${l}${Array.isArray(t)?`<select name="${n}">${t.map(o=>`<option>${o}</option>`).join('')}</select>`:t==='textarea'?`<textarea name="${n}" rows="2"></textarea>`:`<input name="${n}" type="${t||'text'}"${['name','stadium','title','date'].includes(n)?' required':''}>`}</label>`;
+function card(k,x){const c=F[k],u=me(),T=x.name||x.stadium||x.title,mem=(x.mem||[]).includes(D.cur),adm=u.role==='admin',own=x.owner===D.cur;
+return `<article class="card"><h3>${esc(T)}${x.st?` <span class="st s${ST.indexOf(x.st)}">${x.st}</span>`:''}</h3><p>${c.f.slice(1).filter(([n])=>x[n]).map(([n,l])=>`<b>${l}:</b> ${esc(x[n])}`).join('<br>')}${k==='group'?`<br><b>المنضمون:</b> ${(x.mem||[]).length+1}`:''}</p><div class="acts">`
++(k==='group'?`<button data-inv="${x.id}">ادعُ أصدقاءك</button>`+(!own&&!mem?`<button data-join="${x.id}">انضم</button>`:''):'')
++(k==='book'&&adm?`<select data-st="${x.id}" aria-label="حالة الحجز">${ST.map(s=>`<option${s===x.st?' selected':''}>${s}</option>`).join('')}</select>`:'')
++(k==='book'&&own&&x.st!=='ملغي'?`<button data-cx="${x.id}">إلغاء الحجز</button>`:'')
++(own||adm?`<button data-del="${k}:${x.id}">حذف</button>`:'')+`</div></article>`}
+function sec(k,open){const c=F[k],L=D[c.k].filter(mine),g=k==='group'&&!open,O=g?D.groups.filter(x=>!mine(x)):[];
+return `<h2>${g?'مجموعاتي':c.t}</h2><details class="new"${open||!L.length?' open':''}><summary class="btn">+ ${k==='group'?'مجموعة جديدة':k==='book'?'طلب حجز جديد':'موعد تصوير جديد'}</summary><form data-f="${k}" class="frm">${c.f.map(fld).join('')}<button class="btn">حفظ</button></form></details>${L.map(x=>card(k,x)).join('')}${O.length?'<h3>مجموعات أخرى</h3>'+O.map(x=>card(k,x)).join(''):''}`}
+function home(){const u=me(),hero=`<section class="hero">${SVG}<div class="ht"><h1>PLAY GROUP</h1><p>العب، نظّم، واجمع أصحابك</p>${u?'':'<a class="btn y" href="#signup">ابدأ الآن</a>'}</div></section>`;
+if(!u)return hero+'<p class="lead">بلاي جروب يجمع مجموعات كرة القدم وحجوزات الملاعب ومواعيد التصوير في مكان واحد. أنشئ حسابك وابدأ برصيد تجريبي 100 دولار.</p><p><a href="#login">لديّ حساب بالفعل</a></p>';
+const T=[['➕','إنشاء مجموعة جديدة','group'],['🏟️','حجز ملعب','book'],['🎥','مواعيد التصوير','shoot'],['👥','مجموعاتي','groups'],['📅','جدول المواعيد','cal'],['👤','الملف الشخصي','profile'],['⚙️','الإعدادات','prefs']];if(u.role==='admin')T.push(['🛡️','لوحة الإدارة','admin']);
+const t0=new Date().toLocaleDateString('en-CA'),t1=new Date(Date.now()+864e5).toLocaleDateString('en-CA');
+const soon=[...D.groups,...D.bookings,...D.shoots].filter(x=>mine(x)&&x.date&&x.date>=t0&&x.date<=t1&&x.st!=='ملغي').map(x=>`اقترب موعد ${x.name||x.stadium||x.title} بتاريخ ${x.date}`);
+const N=[...soon.map(t=>({t,d:Date.now()})),...D.notes.filter(n=>n.u===u.id).slice(-5).reverse()];
+return hero+`<section class="wel"><h2>أهلاً بك يا ${esc(u.name)} 👋</h2><div class="bal"><small>رصيدك التجريبي</small><b>${u.bal} $</b><small>رصيد افتراضي داخل التطبيق، لا يُسحب ولا يتحول إلى أموال.</small></div></section><nav class="tiles">${T.map(([i,t,h])=>`<a href="#${h}"><span>${i}</span>${t}</a>`).join('')}</nav><h3>الإشعارات</h3>${N.map(n=>`<p class="nt">${esc(n.t)}<small>${new Date(n.d).toLocaleString('ar-EG')}</small></p>`).join('')||'<p class="muted">لا توجد إشعارات بعد.</p>'}`}
+const sm=(m,n)=>{const d=new Date(m+'-01T12:00');d.setMonth(d.getMonth()+n);return d.toISOString().slice(0,7)};
+function cal(){const u=me(),m=D.m||new Date().toISOString().slice(0,7),v=a=>a.filter(x=>u.role==='admin'||mine(x));
+const ev=[...v(D.groups).map(x=>[x.date,x.time,'👥 '+x.name]),...v(D.bookings).filter(x=>x.st!=='ملغي').map(x=>[x.date,x.from,'🏟️ '+x.stadium+' ('+x.st+')']),...v(D.shoots).map(x=>[x.date,x.time,'🎥 '+x.title])].filter(e=>e[0]&&e[0].startsWith(m)).sort((a,b)=>(a[0]+(a[1]||'')).localeCompare(b[0]+(b[1]||'')));
+let last='',h='';for(const[d,t,n]of ev){if(d!==last){h+=`<h3 class="day">${new Date(d+'T12:00').toLocaleDateString('ar-EG',{weekday:'long',day:'numeric',month:'long'})}</h3>`;last=d}h+=`<div class="ev"><time>${esc(t||'')}</time>${esc(n)}</div>`}
+return `<h2>جدول المواعيد</h2><div class="mn"><button data-m="-1">الشهر السابق</button><b>${new Date(m+'-01T12:00').toLocaleDateString('ar-EG',{month:'long',year:'numeric'})}</b><button data-m="1">الشهر التالي</button></div>${h||'<p class="muted">لا توجد مواعيد في هذا الشهر.</p>'}`}
+function profile(){const u=me(),g=D.groups;return `<h2>الملف الشخصي</h2><dl class="pf"><dt>الاسم</dt><dd>${esc(u.name)}</dd><dt>البريد أو الهاتف</dt><dd>${esc(u.id2)}</dd><dt>نوع الحساب</dt><dd>${u.role==='admin'?'مدير التطبيق':g.some(x=>x.owner===u.id)?'مسؤول مجموعة':'مستخدم'}</dd><dt>الرصيد الافتراضي</dt><dd>${u.bal} $</dd><dt>مجموعات أنشأتها</dt><dd>${g.filter(x=>x.owner===u.id).length}</dd><dt>مجموعات انضممت إليها</dt><dd>${g.filter(x=>(x.mem||[]).includes(u.id)).length}</dd><dt>الحجوزات</dt><dd>${D.bookings.filter(x=>x.owner===u.id).length}</dd><dt>مواعيد التصوير</dt><dd>${D.shoots.filter(x=>x.owner===u.id).length}</dd></dl>`}
+const prefs=()=>`<h2>الإعدادات</h2><h3>المظهر</h3><div class="acts"><button data-th="">تلقائي</button><button data-th="light">فاتح</button><button data-th="dark">داكن</button></div><div class="acts"><button data-out="1">تسجيل الخروج</button></div><details><summary>سياسة الخصوصية وشروط الاستخدام</summary><p>تُحفظ بياناتك في متصفح هذا الجهاز فقط ولا تُرسل إلى أي جهة، وتُخزَّن كلمات المرور مشفّرة. الرصيد تجريبي وليس أموالًا حقيقية. استخدم التطبيق لتنظيم أنشطتك فقط، ولا يُسمح بمحاولة الوصول إلى بيانات غيرك.</p></details><details><summary>حذف الحساب</summary><p>سيُحذف حسابك وكل ما أنشأته نهائيًا.</p><button data-du="${D.cur}">أؤكد حذف حسابي</button></details>`;
+function admin(){const U=D.users;return `<h2>لوحة الإدارة</h2><div class="stats">${[['المستخدمون',U.length],['المجموعات',D.groups.length],['الحجوزات',D.bookings.length],['مواعيد التصوير',D.shoots.length]].map(([t,n])=>`<div><b>${n}</b>${t}</div>`).join('')}</div><h3>المستخدمون والرصيد الافتراضي</h3>${U.map(x=>`<div class="ev">${esc(x.name)} (${esc(x.id2)}) ${x.role==='admin'?'مدير':''}<b>${x.bal} $</b><button data-bal="${x.id}:50">+50</button><button data-bal="${x.id}:-50">-50</button>${x.id!==D.cur?`<button data-du="${x.id}">حذف</button>`:''}</div>`).join('')}<h3>الحجوزات</h3>${D.bookings.map(x=>card('book',x)).join('')||'<p class="muted">لا توجد حجوزات.</p>'}<h3>المجموعات</h3>${D.groups.map(x=>card('group',x)).join('')||'<p class="muted">لا توجد مجموعات.</p>'}<h3>مواعيد التصوير</h3>${D.shoots.map(x=>card('shoot',x)).join('')||'<p class="muted">لا توجد مواعيد.</p>'}`}
+const auth=s=>`<h2>${s?'إنشاء حساب':'تسجيل الدخول'}</h2><form data-f="auth" data-s="${s}" class="frm">${s?'<label>الاسم<input name="name" required></label>':''}<label>البريد الإلكتروني أو رقم الهاتف<input name="id" required autocomplete="username"></label><label>كلمة المرور<input name="pw" type="password" minlength="6" required autocomplete="${s?'new-password':'current-password'}"></label><p class="err" id="err"></p><button class="btn">${s?'إنشاء الحساب':'دخول'}</button></form><p>${s?'لديك حساب؟ <a href="#login">سجّل الدخول</a>':'مستخدم جديد؟ <a href="#signup">أنشئ حسابًا</a>'}</p>`;
+function render(){let r=location.hash.slice(1)||'home';const u=me(),pub=['home','login','signup'];
+if(!u&&!pub.includes(r)){location.hash='login';return}
+if(u&&(r==='login'||r==='signup'))r='home';if(r==='admin'&&(!u||u.role!=='admin'))r='home';
+const V={home,login:()=>auth(0),signup:()=>auth(1),group:()=>sec('group',1),groups:()=>sec('group',0),book:()=>sec('book',0),shoot:()=>sec('shoot',0),cal,profile,prefs,admin};
+$('#app').innerHTML=(r==='home'?'':'<a class="back" href="#home">العودة للرئيسية</a>')+(V[r]||home)();
+$('#me').innerHTML=u?`<a href="#profile">${esc(u.name)}</a>`:'<a href="#login">تسجيل الدخول</a>';
+if(D.th)document.documentElement.dataset.theme=D.th;else delete document.documentElement.dataset.theme}
+const hx=async s=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s)))].map(b=>b.toString(16).padStart(2,'0')).join('');
+const err=t=>{const e=$('#err');if(e)e.textContent=t};
+addEventListener('hashchange',()=>{render();scrollTo(0,0)});
+document.addEventListener('submit',async e=>{e.preventDefault();const f=e.target,k=f.dataset.f,o=Object.fromEntries(new FormData(f));
+if(k==='auth'){let id=(o.id||'').trim().toLowerCase(),h;try{h=await hx(id+o.pw)}catch(x){return err('المتصفح لا يدعم التشفير المطلوب')}
+if(f.dataset.s==='1'){if(D.users.some(x=>x.id2===id))return err('هذا الحساب مسجّل بالفعل');const n={id:uid(),id2:id,name:o.name.trim(),h,bal:100,role:D.users.length?'user':'admin'};D.users.push(n);D.cur=n.id;note('مرحبًا بك في PLAY GROUP! بدأت برصيد تجريبي 100 دولار')}
+else{const n=D.users.find(x=>x.id2===id&&x.h===h);if(!n)return err('بيانات الدخول غير صحيحة');D.cur=n.id}
+save();location.hash='home';render();return}
+o.id=uid();o.owner=D.cur;if(k==='book')o.st=ST[0];D[F[k].k].push(o);
+note(k==='book'?`تم إرسال طلب حجز ${o.stadium} وهو بانتظار موافقة المسؤول`:k==='group'?`تم إنشاء المجموعة ${o.name}`:`تم تسجيل موعد التصوير ${o.title}`);
+save();if(k==='group')location.hash='groups';render()});
+document.addEventListener('change',e=>{const s=e.target.dataset.st;if(!s)return;const x=D.bookings.find(b=>b.id===s);x.st=e.target.value;note(`حالة حجز ${x.stadium} أصبحت: ${x.st}`,x.owner);save();render()});
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset,g=()=>D.groups.find(x=>x.id===(d.join||d.inv));
+if(d.del){const[k,id]=d.del.split(':');D[F[k].k]=D[F[k].k].filter(x=>x.id!==id)}
+else if(d.join){const x=g();(x.mem=x.mem||[]).push(D.cur);note(`انضممت إلى مجموعة ${x.name}`);note(`انضم ${me().name} إلى مجموعة ${x.name}`,x.owner)}
+else if(d.cx){const x=D.bookings.find(x=>x.id===d.cx);x.st=ST[3];note(`تم إلغاء حجز ${x.stadium}`)}
+else if(d.inv){const x=g();try{navigator.clipboard.writeText(`انضم إلى مجموعتي ${x.name} على PLAY GROUP: ${location.href.split('#')[0]}`).then(()=>b.textContent='تم نسخ الدعوة',()=>{})}catch(z){}return}
+else if(d.m){D.m=sm(D.m||new Date().toISOString().slice(0,7),+d.m)}
+else if(d.bal){const[id,n]=d.bal.split(':'),u=D.users.find(x=>x.id===id);u.bal+=+n;note(`تم تعديل رصيدك التجريبي إلى ${u.bal} $`,id)}
+else if(d.th!==undefined){D.th=d.th}
+else if(d.out){D.cur=null;location.hash='home'}
+else if(d.du){const id=d.du;D.users=D.users.filter(x=>x.id!==id);['groups','bookings','shoots'].forEach(k=>D[k]=D[k].filter(x=>x.owner!==id));if(id===D.cur){D.cur=null;location.hash='home'}}
+else return;save();render()});
+render();
+</script>
+</body>
+</html>
